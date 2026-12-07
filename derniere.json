@@ -1,8 +1,8 @@
 {
-  "version": 14,
-  "nom": "V0.14",
-  "notes": "• correction de bug quand une nouvel SD vierge et installer\n• ajout de nouvel Map\n• correction de bug d'affichage",
-  "fichier": "update_V0.14.SvLoGGer",
+  "version": 15,
+  "nom": "V0.15",
+  "notes": "• Correction d'un bug lors de l'installation d'une nouvelle carte SD vierge.",
+  "fichier": "update_V0.15.SvLoGGer",
   "taille": 1968544,
-  "sha256": "cb6a7af4ff3072b29879e72498c006a65d2e62fbb1b1307cd6a7a604ad6496bd"
+  "sha256": "3d3eba1d748d36df921b2a6cebdce99eab855a5b5ac52f81de2fe9c79353991b"
 }
