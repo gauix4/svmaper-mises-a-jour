@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "notes": "• correction bug wifi",
-  "fichier": "SvMaper-1.8.apk",
-  "taille": 457141,
-  "sha256": "01bc23ac9d19e03d06d1c2d322cb95cefb50c36474d63506463138697c507b0c"
+  "versionCode": 10,
+  "versionName": "1.9",
+  "notes": "• correction du zom sur les map",
+  "fichier": "SvMaper-1.9.apk",
+  "taille": 457891,
+  "sha256": "fc9a1f719164a1ba68e81e498cb962e58d82f98320b92c12937687a0835ceadb"
 }
