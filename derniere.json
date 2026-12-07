@@ -1,8 +1,8 @@
 {
-  "version": 29,
-  "nom": "V0.29",
-  "notes": "• correction du wifi et de la sd",
-  "fichier": "update_V0.29.SvLoGGer",
-  "taille": 1969456,
-  "sha256": "1353ace827e736be26b9f6bbf8f00c897dc518fc1b5eae27e7fd62452cf816aa"
+  "version": 30,
+  "nom": "V0.30",
+  "notes": "• correction bug wifi",
+  "fichier": "update_V0.30.SvLoGGer",
+  "taille": 1973552,
+  "sha256": "4fc34506c7a3066378dd9d1cd52c7dcf089d28965ffd80055b82b81b05b5a9e8"
 }
