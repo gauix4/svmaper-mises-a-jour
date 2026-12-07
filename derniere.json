@@ -1,8 +1,8 @@
 {
-  "version": 23,
-  "nom": "V0.23",
-  "notes": "• correction du zoom sur map",
-  "fichier": "update_V0.23.SvLoGGer",
+  "version": 24,
+  "nom": "V0.24",
+  "notes": "",
+  "fichier": "update_V0.24.SvLoGGer",
   "taille": 1969072,
-  "sha256": "cf7ea99005778498ddf22b9e96fe8351b4e034b9ad5923ce7fa0951ca2fc15c8"
+  "sha256": "52856b677c9dec138c433063f5609d956bc4885bede50116a369101caff230fa"
 }
