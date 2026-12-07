@@ -1,8 +1,8 @@
 {
-  "version": 26,
-  "nom": "V0.26",
-  "notes": "• correction de bug",
-  "fichier": "update_V0.26.SvLoGGer",
+  "version": 27,
+  "nom": "V0.27",
+  "notes": "",
+  "fichier": "update_V0.27.SvLoGGer",
   "taille": 1969072,
-  "sha256": "e995eb45d7f9a789ee394370ed0337d64c29006fda214228c389f6ba46f99608"
+  "sha256": "6ffc38098f8ed8ec128079c1299c4864da07fab59577145290c4cc73d60ffbf9"
 }
