@@ -1,8 +1,8 @@
 {
-  "version": 22,
-  "nom": "V0.22",
-  "notes": "• correction de bug qui empeche la selection de plusieur cas map",
-  "fichier": "update_V0.22.SvLoGGer",
+  "version": 23,
+  "nom": "V0.23",
+  "notes": "• correction du zoom sur map",
+  "fichier": "update_V0.23.SvLoGGer",
   "taille": 1969072,
-  "sha256": "87f714fcb43f4f88fc8905431bbbcbeda86df38fd905c086acf0a147bf5380f8"
+  "sha256": "cf7ea99005778498ddf22b9e96fe8351b4e034b9ad5923ce7fa0951ca2fc15c8"
 }
