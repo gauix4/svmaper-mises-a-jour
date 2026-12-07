@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10",
-  "notes": "• correction du wifi et de la sd",
-  "fichier": "SvMaper-1.10.apk",
-  "taille": 457989,
-  "sha256": "abff675899ae12b1f51cf796f3c3d4bef6ac4f0f89efe25b8ace302e62298e3c"
+  "versionCode": 12,
+  "versionName": "1.11",
+  "notes": "• coorection bug affichage map\n• corection bug changement valeur map",
+  "fichier": "SvMaper-1.11.apk",
+  "taille": 457984,
+  "sha256": "fd96aba3cb021644006609b71615c38f173ad906f3170292809064eaf8720d48"
 }
