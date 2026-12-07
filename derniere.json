@@ -1,8 +1,8 @@
 {
-  "version": 20,
-  "nom": "V0.20",
-  "notes": "• correction de l'affichage des Map",
-  "fichier": "update_V0.20.SvLoGGer",
-  "taille": 1968960,
-  "sha256": "6ab82f174fa382a96ee6deb3763ec47aaa95ab712f8b9ca76933c04424b3d3f6"
+  "version": 21,
+  "nom": "V0.21",
+  "notes": "• connextion automatique sur l'application",
+  "fichier": "update_V0.21.SvLoGGer",
+  "taille": 1969072,
+  "sha256": "55afa8c92cd9a8f330d4d0ce84b3310a54da06787a5dba488191ee0fef0b54cc"
 }
