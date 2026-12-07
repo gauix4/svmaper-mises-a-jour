@@ -1,8 +1,8 @@
 {
-  "version": 21,
-  "nom": "V0.21",
-  "notes": "• connextion automatique sur l'application",
-  "fichier": "update_V0.21.SvLoGGer",
+  "version": 22,
+  "nom": "V0.22",
+  "notes": "• correction de bug qui empeche la selection de plusieur cas map",
+  "fichier": "update_V0.22.SvLoGGer",
   "taille": 1969072,
-  "sha256": "55afa8c92cd9a8f330d4d0ce84b3310a54da06787a5dba488191ee0fef0b54cc"
+  "sha256": "87f714fcb43f4f88fc8905431bbbcbeda86df38fd905c086acf0a147bf5380f8"
 }
