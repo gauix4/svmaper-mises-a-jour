@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "• correction de la reconnextion automatique au SvMapper",
-  "fichier": "SvMaper-1.5.apk",
-  "taille": 456490,
-  "sha256": "4f2f40b80e6c4d3c9e871c144c2fef352d1ec5050ce381035d249f14230b09f8"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "• Connextion automatique au SvMapper",
+  "fichier": "SvMaper-1.6.apk",
+  "taille": 457057,
+  "sha256": "16a459e2d218371c93d01dac8998f6cf26cbdc928eb3e05938d54fe57244d49b"
 }
