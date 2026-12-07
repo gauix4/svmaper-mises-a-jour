@@ -1,8 +1,8 @@
 {
-  "version": 16,
-  "nom": "V0.16",
-  "notes": "• Correction du fonctionnement de la LED pendant la mise à jour\n• Correction de bug de mise à jour",
-  "fichier": "update_V0.16.SvLoGGer",
+  "version": 17,
+  "nom": "V0.17",
+  "notes": "• Correction du fonctionnement de la LED pendant la mise à jour\n• Correction de bug durant la mise à jour",
+  "fichier": "update_V0.17.SvLoGGer",
   "taille": 1968576,
-  "sha256": "51dc2f24bbbf4e114101b3170399e214e6ed7295194c96f371faa936bf985ad6"
+  "sha256": "74e8bff2a4508894f3682bf86a6a794336503eb784a0e2455b7831f47eb4a5fc"
 }
