@@ -1,8 +1,8 @@
 {
-  "version": 28,
-  "nom": "V0.28",
-  "notes": "• correction du zom",
-  "fichier": "update_V0.28.SvLoGGer",
-  "taille": 1969072,
-  "sha256": "9bd3e3b2410c201466710d6baa0b3c4d94d05aa585f08efad030e6af98a48317"
+  "version": 29,
+  "nom": "V0.29",
+  "notes": "• correction du wifi et de la sd",
+  "fichier": "update_V0.29.SvLoGGer",
+  "taille": 1969456,
+  "sha256": "1353ace827e736be26b9f6bbf8f00c897dc518fc1b5eae27e7fd62452cf816aa"
 }
