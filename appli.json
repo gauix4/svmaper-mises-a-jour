@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "notes": "",
-  "fichier": "SvMaper-1.2.apk",
-  "taille": 456277,
-  "sha256": "54492e5b2839c10069033ac0473c104edfed7ff8d9e425920db9fd79c981ff65"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "• verification de mise à jours à l'ouverture",
+  "fichier": "SvMaper-1.3.apk",
+  "taille": 456361,
+  "sha256": "b272e534c86483a10938af24d4f62e5f7a75402618fdcd1751fc5f461cd92a78"
 }
