@@ -1,8 +1,8 @@
 {
-  "version": 13,
-  "nom": "V0.13",
-  "notes": "• Cryptage ok\n• teste de la mise à jours\n• teste du bon deroulement du deploiment\n• correction de bug\n• ajout de nouvel carto",
-  "fichier": "update_V0.13.SvLoGGer",
-  "taille": 1968608,
-  "sha256": "6785ce749ad1c19d64590c397eb450b2144a206443c5b04ff406783d28e02a4d"
+  "version": 14,
+  "nom": "V0.14",
+  "notes": "• correction de bug quand une nouvel SD vierge et installer\n• ajout de nouvel Map\n• correction de bug d'affichage",
+  "fichier": "update_V0.14.SvLoGGer",
+  "taille": 1968544,
+  "sha256": "cb6a7af4ff3072b29879e72498c006a65d2e62fbb1b1307cd6a7a604ad6496bd"
 }
