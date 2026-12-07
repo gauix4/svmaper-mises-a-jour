@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "• correction de bug de recherche de mise à jour",
-  "fichier": "SvMaper-1.7.apk",
-  "taille": 457098,
-  "sha256": "cc7aa2f90c9d2b40c6bee1f6e89a4fd6c5bfa27d8471ed304201471f97ac1273"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "• correction bug wifi",
+  "fichier": "SvMaper-1.8.apk",
+  "taille": 457141,
+  "sha256": "01bc23ac9d19e03d06d1c2d322cb95cefb50c36474d63506463138697c507b0c"
 }
