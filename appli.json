@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "• Correction de bug si nouvel SD\n• Ajout de nouvels Map",
-  "fichier": "SvMaper-1.4.apk",
-  "taille": 456354,
-  "sha256": "9586737522b48c20cb1662e6af402b71fd5a2c8e27014c0e880d934435c3ff69"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "• correction de la reconnextion automatique au SvMapper",
+  "fichier": "SvMaper-1.5.apk",
+  "taille": 456490,
+  "sha256": "4f2f40b80e6c4d3c9e871c144c2fef352d1ec5050ce381035d249f14230b09f8"
 }
