@@ -1,8 +1,8 @@
 {
-  "version": 19,
-  "nom": "V0.19",
-  "notes": "• Correction de la mise à jours trop longue",
-  "fichier": "update_V0.19.SvLoGGer",
+  "version": 20,
+  "nom": "V0.20",
+  "notes": "• correction de l'affichage des Map",
+  "fichier": "update_V0.20.SvLoGGer",
   "taille": 1968960,
-  "sha256": "3ef274791c378686c14ed5c9a6db0aa873e808ed1f8a4433b57a63bfdcb87ef0"
+  "sha256": "6ab82f174fa382a96ee6deb3763ec47aaa95ab712f8b9ca76933c04424b3d3f6"
 }
