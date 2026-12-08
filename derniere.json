@@ -1,8 +1,8 @@
 {
-  "version": 32,
-  "nom": "V0.32",
-  "notes": "",
-  "fichier": "update_V0.32.SvLoGGer",
+  "version": 33,
+  "nom": "V0.33",
+  "notes": "• correction affichage des valeurs",
+  "fichier": "update_V0.33.SvLoGGer",
   "taille": 1973552,
-  "sha256": "836dacbf9e1bacd8a52bac6977ee1e0efad50e09c246a68fc77042da56b1453a"
+  "sha256": "ef9b35f6e699c4b21ee717187c661ed615ea73e8053ce3dbad016e8642e9844c"
 }
