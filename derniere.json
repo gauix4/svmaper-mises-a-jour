@@ -1,8 +1,8 @@
 {
-  "version": 31,
-  "nom": "V0.31",
-  "notes": "• correction affichage des map",
-  "fichier": "update_V0.31.SvLoGGer",
+  "version": 32,
+  "nom": "V0.32",
+  "notes": "",
+  "fichier": "update_V0.32.SvLoGGer",
   "taille": 1973552,
-  "sha256": "7110415f224182f95072b810edd8fcd7dce7237576e021eb14f0476cc3d3c37b"
+  "sha256": "836dacbf9e1bacd8a52bac6977ee1e0efad50e09c246a68fc77042da56b1453a"
 }
