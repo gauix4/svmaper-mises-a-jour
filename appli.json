@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.12",
-  "notes": "• modiffication du visuel de mise à jour",
-  "fichier": "SvMaper-1.12.apk",
-  "taille": 462347,
-  "sha256": "1e730521fb3549d04df2f578a8fe2dbe20b74c3c3c000b5e4fd39f0bd787fb7c"
+  "versionCode": 14,
+  "versionName": "1.13",
+  "notes": "• Retour automatique de bug",
+  "fichier": "SvMaper-1.13.apk",
+  "taille": 471751,
+  "sha256": "c052ece51ae24374964b28af7849dcfe53409c229f7ace40ca9760e6eb26f2a3"
 }
