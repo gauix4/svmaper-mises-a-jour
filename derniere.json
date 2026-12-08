@@ -1,8 +1,8 @@
 {
-  "version": 30,
-  "nom": "V0.30",
-  "notes": "• corection bug wifi",
-  "fichier": "update_V0.30.SvLoGGer",
+  "version": 31,
+  "nom": "V0.31",
+  "notes": "• correction affichage des map",
+  "fichier": "update_V0.31.SvLoGGer",
   "taille": 1973552,
-  "sha256": "4fc34506c7a3066378dd9d1cd52c7dcf089d28965ffd80055b82b81b05b5a9e8"
+  "sha256": "7110415f224182f95072b810edd8fcd7dce7237576e021eb14f0476cc3d3c37b"
 }
